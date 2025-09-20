@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+apiKey.txt
+.env
+.env.local
+.env.*.local
+unplashAccessKey.txt
+firebaseServiceAccountKey.json
+firebaseServiceAccountKey.*.json
+firebase-debug.log
+firebase-error.log
